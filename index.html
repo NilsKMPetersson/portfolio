@@ -22,8 +22,8 @@
     </div>
     <div class="w3-bar-block">
       <a href="#" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Home</a>
-      <a href="#grannySynth" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">GrannySynth</a>
       <a href="#software" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Software</a>
+      <a href="#grannySynth" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">GrannySynth</a>
       <a href="#Hardware" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Hardware</a>
       <a href="#Music" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Music</a>
       <a href="#contact" onclick="w3_close()" class="w3-bar-item w3-button w3-hover-white">Contact</a>
@@ -50,8 +50,47 @@
         I am currently working at MAAT Digital as Head Developer. If you have any questions about my work, please get in touch! Always happy to chat.</p>
     </div>
 
+    <div class="w3-container" id="software" style="margin-top:75px">
+      <h1 class="w3-xxxlarge w3-text-red"><b>Software.</b></h1>
+      <hr style="width:50px;border:5px solid red" class="w3-round">
+      <p>At <a href="https://www.maat.digital/">MAAT Digital</a>, I develop JUCE/C++ audio plug-ins and build Python tools to test them in DAWs on macOS and Windows.</p>
+    </div>
+
+    <div class="project-list">
+      <article class="project-row">
+        <button type="button" class="video-facade" data-embed="https://www.youtube.com/embed/xb_J2ibMnnY?autoplay=1" data-title="Mind The Gap introduction" aria-label="Play the intro by Friedemann Tischmeyer">
+          <img src="images/mtg.png" alt="">
+          <span>Play</span>
+        </button>
+        <div class="project-copy">
+          <h3>MAAT MtG - Mind The Gap</h3>
+          <p class="w3-opacity">Multi-platform speech processing plugin</p>
+          <p>A dialog and speech plugin written in C++ and JUCE with Adam Shield. It is launched and for sale. <a href="https://www.maat.digital/mtg/">Take a closer look on the MAAT website.</a></p>
+        </div>
+      </article>
+      <article class="project-row">
+        <img class="project-still" src="images/tonesampler.png" alt="toneSampler plugin">
+        <div class="project-copy">
+          <h3>toneSampler</h3>
+          <p class="w3-opacity">Room tone regeneration plugin for Pro Tools AudioSuite</p>
+          <p>My NYU thesis plugin. It samples a room and resynthesizes room tone so a dialogue editor does not have to loop a short noise bed.</p>
+        </div>
+      </article>
+      <article class="project-row">
+        <button type="button" class="video-facade" data-embed="https://www.youtube.com/embed/Df6FxNy0kgw?autoplay=1" data-title="8-Bit Machine demo" aria-label="Play the 8-Bit Machine demo">
+          <img src="images/8bit.png" alt="">
+          <span>Play</span>
+        </button>
+        <div class="project-copy">
+          <h3>8-Bit Machine</h3>
+          <p class="w3-opacity">Max MSP chiptune instrument</p>
+          <p>An early standalone chiptune toy: an 8-bit synth, bitcrushed drums, and a small improv algorithm.</p>
+        </div>
+      </article>
+    </div>
+
     <div class="w3-container" id="grannySynth" style="margin-top:80px">
-      <p>Before you read on, take a moment to make some noise using my web-based granular synthesizer.</p>
+      <p>Try my browser-based granular synthesizer.</p>
       <h1 class="w3-xxxlarge w3-text-red"><b>Nils's GrannySynth</b></h1>
       <hr style="width:50px;border:5px solid red" class="w3-round">
       <div class="granny-controls">
@@ -106,46 +145,6 @@
         <img id="img01" class="w3-image" alt="">
         <p id="caption"></p>
       </div>
-    </div>
-
-    <div class="w3-container" id="software" style="margin-top:75px">
-      <h1 class="w3-xxxlarge w3-text-red"><b>Software.</b></h1>
-      <hr style="width:50px;border:5px solid red" class="w3-round">
-      <p>I like to make music and audio editing software. My favorite programming language is C++, but I have also worked in Python, Javascript, and Max MSP.
-        I am currently Head Developer at MAAT Digital. To learn more about the cool plug-ins I work on, <a href="https://www.maat.digital/">click here!</a></p>
-    </div>
-
-    <div class="project-list">
-      <article class="project-row">
-        <button type="button" class="video-facade" data-embed="https://www.youtube.com/embed/xb_J2ibMnnY?autoplay=1" data-title="Mind The Gap introduction" aria-label="Play the intro by Friedemann Tischmeyer">
-          <img src="images/mtg.png" alt="">
-          <span>Play</span>
-        </button>
-        <div class="project-copy">
-          <h3>MAAT MtG - Mind The Gap</h3>
-          <p class="w3-opacity">Multi-platform speech processing plugin</p>
-          <p>A dialog and speech plugin written in C++ and JUCE with Adam Shield. It is launched and for sale. <a href="https://www.maat.digital/mtg/">Take a closer look on the MAAT website.</a></p>
-        </div>
-      </article>
-      <article class="project-row">
-        <img class="project-still" src="images/tonesampler.png" alt="toneSampler plugin">
-        <div class="project-copy">
-          <h3>toneSampler</h3>
-          <p class="w3-opacity">Room tone regeneration plugin for Pro Tools AudioSuite</p>
-          <p>My NYU thesis plugin. It samples a room and resynthesizes room tone so a dialogue editor does not have to loop a short noise bed.</p>
-        </div>
-      </article>
-      <article class="project-row">
-        <button type="button" class="video-facade" data-embed="https://www.youtube.com/embed/Df6FxNy0kgw?autoplay=1" data-title="8-Bit Machine demo" aria-label="Play the 8-Bit Machine demo">
-          <img src="images/8bit.png" alt="">
-          <span>Play</span>
-        </button>
-        <div class="project-copy">
-          <h3>8-Bit Machine</h3>
-          <p class="w3-opacity">Max MSP chiptune instrument</p>
-          <p>An early standalone chiptune toy: an 8-bit synth, bitcrushed drums, and a small improv algorithm.</p>
-        </div>
-      </article>
     </div>
 
     <div class="w3-container" id="Hardware" style="margin-top:75px">

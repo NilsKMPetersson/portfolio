@@ -41,6 +41,11 @@ body {font-size:16px; background:#fff; color:#111;}
   margin: 0 8px 8px 0;
   cursor: pointer;
 }
+
+.granny-controls input[type="file"] {
+  max-width: 100%;
+}
+
 .w3-half img{margin-bottom:-6px;margin-top:16px;opacity:0.8;cursor:pointer}
 .w3-half img:hover{opacity:1}
 .circular--square {
@@ -113,6 +118,13 @@ body {font-size:16px; background:#fff; color:#111;}
   border: 0;
 }
 
+/* Leave room above anchor targets for the fixed W3.CSS mobile header. */
+@media (max-width: 992px) {
+  html {
+    scroll-padding-top: 80px;
+  }
+}
+
 @media (max-width: 700px) {
   .project-row {
     grid-template-columns: 1fr;
@@ -125,6 +137,16 @@ body {font-size:16px; background:#fff; color:#111;}
     width: 100%;
     height: auto;
     aspect-ratio: 16 / 10;
+  }
+}
+
+@media (max-width: 360px) {
+  #showcase h1 {
+    font-size: 56px !important;
+  }
+
+  #grannySynth h1 {
+    font-size: 40px !important;
   }
 }
 
